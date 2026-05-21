@@ -1,0 +1,280 @@
+{
+  "destinations": [
+    {
+      "id": "tokyo",
+      "name": "Tokyo",
+      "country": "Japan",
+      "continent": "Asia",
+      "image": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80",
+      "price": 1500,
+      "rating": 4.9,
+      "description": "A fascinating blend of traditional temples and cutting-edge technology."
+    },
+    {
+      "id": "dubai",
+      "name": "Dubai",
+      "country": "UAE",
+      "continent": "Asia",
+      "image": "https://images.unsplash.com/photo-1512453979798-5ea266f8880c?w=800&q=80",
+      "price": 1800,
+      "rating": 4.7,
+      "description": "Experience luxury and innovation in this desert oasis."
+    },
+    {
+      "id": "maldives",
+      "name": "Maldives",
+      "country": "Maldives",
+      "continent": "Asia",
+      "image": "https://images.unsplash.com/photo-1514282401047-d79a71a590e8?w=800&q=80",
+      "price": 2500,
+      "rating": 5,
+      "description": "Paradise on Earth with crystal-clear waters and pristine beaches."
+    },
+    {
+      "id": "new-york",
+      "name": "New York",
+      "country": "USA",
+      "continent": "North America",
+      "image": "https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=800&q=80",
+      "price": 1400,
+      "rating": 4.6,
+      "description": "The city that never sleeps offers endless possibilities."
+    },
+    {
+      "id": "rome",
+      "name": "Rome",
+      "country": "Italy",
+      "continent": "Europe",
+      "image": "https://images.unsplash.com/photo-1552832230-c0197dd311b5?w=800&q=80",
+      "price": 1100,
+      "rating": 4.8,
+      "description": "Ancient history meets vibrant modern life in the Eternal City."
+    },
+    {
+      "id": "bali",
+      "name": "Bali",
+      "country": "Indonesia",
+      "continent": "Asia",
+      "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4?w=800&q=80",
+      "price": 900,
+      "rating": 4.7,
+      "description": "Tropical paradise known for beaches, temples, and rice terraces."
+    },
+    {
+      "id": "sydney",
+      "name": "Sydney",
+      "country": "Australia",
+      "continent": "Oceania",
+      "image": "https://images.unsplash.com/photo-1506973035872-a4ec16b8e8d9?w=800&q=80",
+      "price": 1600,
+      "rating": 4.5,
+      "description": "Stunning harbor, iconic opera house, and beautiful beaches."
+    }
+  ],
+  "hotels": [
+    {
+      "id": "grand-paris",
+      "name": "Grand Hotel Paris",
+      "location": "Paris, France",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80",
+      "price": 350,
+      "rating": 4.9,
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Restaurant"
+      ],
+      "coordinates": {
+        "lat": 48.8566,
+        "lng": 2.3522
+      }
+    },
+    {
+      "id": "tokyo-imperial",
+      "name": "Tokyo Imperial Hotel",
+      "location": "Tokyo, Japan",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800&q=80",
+      "price": 420,
+      "rating": 4.8,
+      "amenities": [
+        "WiFi",
+        "Gym",
+        "Restaurant",
+        "Business Center"
+      ],
+      "coordinates": {
+        "lat": 35.6762,
+        "lng": 139.6503
+      }
+    },
+    {
+      "id": "burj-dubai",
+      "name": "Burj Al Arab",
+      "location": "Dubai, UAE",
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80",
+      "price": 1200,
+      "rating": 5,
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Beach",
+        "Restaurant"
+      ],
+      "coordinates": {
+        "lat": 25.1412,
+        "lng": 55.1853
+      }
+    },
+    {
+      "id": "maldives-resort",
+      "name": "Maldives Paradise Resort",
+      "location": "Maldives",
+      "image": "https://images.unsplash.com/photo-1439066615861-d1af74d74000?w=800&q=80",
+      "price": 800,
+      "rating": 4.9,
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Spa",
+        "Beach",
+        "Diving"
+      ],
+      "coordinates": {
+        "lat": 3.2028,
+        "lng": 73.2207
+      }
+    },
+    {
+      "id": "manhattan-plaza",
+      "name": "Manhattan Plaza Hotel",
+      "location": "New York, USA",
+      "image": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=800&q=80",
+      "price": 380,
+      "rating": 4.6,
+      "amenities": [
+        "WiFi",
+        "Gym",
+        "Restaurant",
+        "Bar"
+      ],
+      "coordinates": {
+        "lat": 40.758,
+        "lng": -73.9855
+      }
+    },
+    {
+      "id": "rome-grand",
+      "name": "Rome Grand Palace",
+      "location": "Rome, Italy",
+      "image": "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?w=800&q=80",
+      "price": 290,
+      "rating": 4.7,
+      "amenities": [
+        "WiFi",
+        "Restaurant",
+        "Spa",
+        "Garden"
+      ],
+      "coordinates": {
+        "lat": 41.9028,
+        "lng": 12.4964
+      }
+    },
+    {
+      "id": "sydney-harbor",
+      "name": "Sydney Harbor Hotel",
+      "location": "Sydney, Australia",
+      "image": "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=800&q=80",
+      "price": 450,
+      "rating": 4.7,
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Restaurant",
+        "Bar"
+      ],
+      "coordinates": {
+        "lat": -33.8688,
+        "lng": 151.2093
+      }
+    },
+    {
+      "id": "istanbul-hotel",
+      "name": "Istanbul Sultan Hotel",
+      "location": "Istanbul, Turkey",
+      "image": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=800&q=80",
+      "price": 320,
+      "rating": 4.8,
+      "amenities": [
+        "WiFi",
+        "Spa",
+        "Restaurant",
+        "Gym"
+      ],
+      "coordinates": {
+        "lat": 41.0082,
+        "lng": 28.9784
+      }
+    },
+    {
+      "id": "bali-resort",
+      "name": "Bali Beach Resort",
+      "location": "Bali, Indonesia",
+      "image": "https://images.unsplash.com/photo-1439066615861-d1af74d74000?w=800&q=80",
+      "price": 280,
+      "rating": 4.6,
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Beach",
+        "Restaurant"
+      ],
+      "coordinates": {
+        "lat": -8.3405,
+        "lng": 115.092
+      }
+    },
+    {
+      "id": "london-grand",
+      "name": "London Grand Hotel",
+      "location": "London, UK",
+      "image": "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=800&q=80",
+      "price": 520,
+      "rating": 4.9,
+      "amenities": [
+        "WiFi",
+        "Gym",
+        "Restaurant",
+        "Spa"
+      ],
+      "coordinates": {
+        "lat": 51.5074,
+        "lng": -0.1278
+      }
+    },
+    {
+      "id": "dubai-beach",
+      "name": "Dubai Beach Resort",
+      "location": "Dubai, UAE",
+      "image": "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=800&q=80",
+      "price": 680,
+      "rating": 4.9,
+      "amenities": [
+        "WiFi",
+        "Pool",
+        "Beach",
+        "Spa",
+        "Restaurant"
+      ],
+      "coordinates": {
+        "lat": 25.2048,
+        "lng": 55.2708
+      }
+    }
+  ],
+  "bookings": [],
+  "users": [],
+  "$schema": "./node_modules/json-server/schema.json"
+}
