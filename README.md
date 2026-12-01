@@ -13,4 +13,15 @@ A modern responsive travel website built with React and CSS.
 - CSS
 
 ## Author
+
+## Screenshots
+
+### Home Page
+![Home Page](Screenshot%20(52).png)
+
+### Section 2
+![Section 2](Screenshot%20(53).png)
+
+### Section 3
+![Section 3](Screenshot%20(54).png)
 Razia Ishaqzai
