@@ -1,6 +1,6 @@
 // services/api.ts
 
-const API_BASE_URL = 'http://localhost:3001';
+const API_BASE_URL = 'https://travel-website-dovf.onrender.com';
 
 // ============ Destinations ============
 export async function fetchDestinations() {
